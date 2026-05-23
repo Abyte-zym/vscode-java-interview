@@ -1,0 +1,14 @@
+{
+  "name": "java-interview-daily",
+  "displayName": "Java面试每日一题",
+  "description": "打开VS Code自动弹出一道Java面试真题。上千次BOSS沟通+30+场面试实战沉淀。备战阿里/字节/美团/拼多多。",
+  "version": "1.0.0",
+  "publisher": "java-interview-lab",
+  "engines": { "vscode": "^1.60.0" },
+  "categories": ["Education"],
+  "keywords": ["java","interview","面试","spring","mysql","redis","leetcode"],
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js",
+  "repository": { "type": "git", "url": "https://github.com/Abyte-zym/vscode-java-interview.git" },
+  "license": "MIT"
+}
